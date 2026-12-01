@@ -1,0 +1,30 @@
+{
+  "proyecto": 1,
+  "version": "1.0",
+  "configuracion": {
+    "funcion": "f2",
+    "poblacion": 100,
+    "generaciones": 100,
+    "tolerancia": 0.0001,
+    "cruce": 0.6,
+    "mutacion": 0.01,
+    "elite": 0.02,
+    "semilla": 42
+  },
+  "formula": "20 + e - 20 exp(-0.2|x|) - exp(cos(2πx))",
+  "sentido": "Maximizar",
+  "paginas": "151, 297–304 (versión 1.0)",
+  "intervalo": [
+    0,
+    32
+  ],
+  "bits": 19,
+  "resolucion": 6.103527266554387e-05,
+  "elite_individuos": 2,
+  "generaciones_completadas": 100,
+  "deap": "1.4.4",
+  "generacion_grafica": 100,
+  "mejor_x": 31.500548363777856,
+  "mejor_f": 22.31367813577548,
+  "fuente": "Araujo y Cervigón (2009), Algoritmos evolutivos: un enfoque práctico"
+}

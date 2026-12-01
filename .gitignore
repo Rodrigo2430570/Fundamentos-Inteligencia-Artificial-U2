@@ -1,0 +1,19 @@
+# Entornos de Python, cachés y archivos locales
+.venv/
+venv/
+env/
+__pycache__/
+*.py[co]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+!.env.template
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Exportaciones nuevas de la práctica de algoritmos genéticos
+/U2 - Algoritmos genéticos/resultados/P1_v*/
+/U2 - Algoritmos genéticos/resultados/ejemplo_libro/

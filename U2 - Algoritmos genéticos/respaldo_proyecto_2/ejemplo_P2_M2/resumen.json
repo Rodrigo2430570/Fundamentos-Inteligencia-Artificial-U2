@@ -1,0 +1,29 @@
+{
+  "configuracion": {
+    "proyecto": 2,
+    "funcion": "min2",
+    "poblacion": 100,
+    "generaciones": 100,
+    "tolerancia": 0.0001,
+    "cruce": 0.6,
+    "mutacion": 0.01,
+    "elite": 0.02,
+    "semilla": 42
+  },
+  "formula": "-|x sin(√|x|)|",
+  "sentido": "Minimizar",
+  "paginas": "153, 305–312 (versión 2.0)",
+  "intervalo": [
+    -250,
+    250
+  ],
+  "bits": null,
+  "resolucion": null,
+  "elite_individuos": 2,
+  "generaciones_completadas": 100,
+  "deap": "1.4.4",
+  "generacion_grafica": 100,
+  "mejor_x": -203.8142595538871,
+  "mejor_f": -201.84321788185474,
+  "fuente": "Araujo y Cervigón (2009), Algoritmos evolutivos: un enfoque práctico"
+}
